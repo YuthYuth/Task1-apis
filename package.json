@@ -1,0 +1,12 @@
+{
+  "name": "task1-multiple-apis",
+  "version": "1.0.0",
+  "description": "Task 1 - Multiple APIs using Node.js and Express, deployed on EC2",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
